@@ -1,18 +1,18 @@
-# 🍽️ Cantina ETEC — Sistema Web de Divulgação e Gerenciamento do Cardápio Escolar
+# Cantina ETEC — Sistema Web de Divulgação e Gerenciamento do Cardápio Escolar
 
 Sistema web desenvolvido como Trabalho de Conclusão de Curso (TCC), em equipe, na **ETEC Parque da Juventude**. O projeto tem como objetivo facilitar a consulta ao cardápio escolar e oferecer ferramentas de interação entre alunos, funcionários e administração da cantina.
 
 A aplicação reúne uma interface desenvolvida em React e uma API em Node.js, organizada em módulos para autenticação, gerenciamento de cardápios, avaliações, comentários e administração.
 
-## 📌 Sobre o projeto
+## Sobre o projeto
 
 A Cantina ETEC foi idealizada para centralizar informações sobre as refeições oferecidas pela escola, permitindo que os alunos consultem os cardápios e interajam com a comunidade escolar.
 
 O sistema também contempla uma área administrativa para gerenciamento de usuários, pratos, cardápios, avisos e comentários.
 
-## ✨ Funcionalidades
+## Funcionalidades
 
-### 👨‍🎓 Área do aluno
+### Área do aluno
 - Cadastro e autenticação de usuários.
 - Confirmação de endereço de e-mail.
 - Recuperação de conta e senha.
@@ -21,14 +21,14 @@ O sistema também contempla uma área administrativa para gerenciamento de usuá
 - Avaliações e comentários sobre as refeições.
 - Histórico de interações.
 
-### 🍽️ Área da cantina
+### Área da cantina
 - Painel de gerenciamento da cantina.
 - Gerenciamento de pratos e cardápios.
 - Organização das refeições por data.
 - Calendário de cardápios.
 - Visualização e gerenciamento de comentários.
 
-### 🛠️ Administração
+### Administração
 - Painel administrativo.
 - Gerenciamento de alunos e funcionários.
 - Gerenciamento de pratos e cardápios.
@@ -36,7 +36,7 @@ O sistema também contempla uma área administrativa para gerenciamento de usuá
 - Moderação de comentários.
 - Histórico de ações de moderação.
 
-### 🔐 Segurança e serviços
+### Segurança e serviços
 - Autenticação baseada em JWT.
 - Criptografia de senhas com bcryptjs.
 - Validação de dados com Zod.
@@ -46,7 +46,7 @@ O sistema também contempla uma área administrativa para gerenciamento de usuá
 
 *As funcionalidades descritas correspondem aos módulos presentes no código. A disponibilidade de cada fluxo depende da configuração dos serviços externos e da integração com o banco de dados.*
 
-## 💻 Tecnologias utilizadas
+## Tecnologias utilizadas
 
 ### Frontend
 - **React 18** — construção das interfaces.
@@ -71,7 +71,7 @@ O sistema também contempla uma área administrativa para gerenciamento de usuá
 - **CORS** — configuração de acesso entre origens.
 - **express-rate-limit** — limitação de requisições.
 
-## 🏗️ Estrutura do projeto
+## Estrutura do projeto
 
 ```text
 cantina-etec/
@@ -107,7 +107,7 @@ cantina-etec/
 └── README.md
 ```
 
-## ⚙️ Como executar o projeto
+## Como executar o projeto
 
 ### Pré-requisitos
 
@@ -221,7 +221,7 @@ npm run build
 
 **Importante:** o endereço da API no frontend deve apontar para o endereço correto do backend no ambiente em que a aplicação for executada.
 
-## 🧪 Verificações realizadas
+## Verificações realizadas
 
 Durante a preparação desta versão do repositório, foram realizadas as seguintes verificações:
 
@@ -235,7 +235,7 @@ Durante a preparação desta versão do repositório, foram realizadas as seguin
 
 A conexão com o MySQL depende de um servidor e de um banco de dados acessíveis. A integração completa de todos os fluxos ainda não foi validada de ponta a ponta neste ambiente.
 
-## 🔒 Segurança
+## Segurança
 
 - Arquivos `.env` não devem ser publicados.
 - O arquivo `.env.example` contém somente valores fictícios.
@@ -243,13 +243,17 @@ A conexão com o MySQL depende de um servidor e de um banco de dados acessíveis
 - Não compartilhe senhas, tokens ou chaves de serviços externos.
 - Configure corretamente CORS e as URLs de produção antes de disponibilizar o sistema publicamente.
 
-## 📷 Demonstração
+## Demonstração
 
 Uma demonstração pública independente do banco de dados de produção poderá ser disponibilizada separadamente, utilizando dados fictícios para apresentar os principais fluxos da interface.
 
 O código-fonte completo do projeto está disponível neste repositório.
 
-## 🎓 Contexto acadêmico
+## Contexto acadêmico
+
+Projeto desenvolvido em equipe como Trabalho de Conclusão de Curso na ETEC Parque da Juventude, aplicando conhecimentos de desenvolvimento web, APIs, bancos de dados relacionais, autenticação, segurança, validação de dados e construção de interfaces.
+
+Cantina ETEC — Projeto acadêmico | ETEC Parque da Juventude
 
 Projeto desenvolvido em equipe como Trabalho de Conclusão de Curso na **ETEC Parque da Juventude**, aplicando conhecimentos de desenvolvimento web, APIs, bancos de dados relacionais, autenticação, segurança, validação de dados e construção de interfaces.
 

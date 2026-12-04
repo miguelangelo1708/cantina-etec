@@ -145,6 +145,13 @@ router.get('/confirmar', async (req, res) => {
       </div>
     `)
   } catch (erro) {
+    // Log detalhado para diagnóstico — erro.name diz exatamente o motivo:
+    // TokenExpiredError (token realmente expirou),
+    // JsonWebTokenError: invalid signature (JWT_SECRET diferente do usado
+    // para assinar o token — comum ao trocar de ambiente/máquina),
+    // JsonWebTokenError: jwt malformed (link cortado/quebrado pelo cliente de email).
+    console.error('[CONFIRMAR EMAIL] Erro:', erro.name, '-', erro.message)
+
     res.status(400).send(`
       <div style="font-family: Arial, sans-serif; text-align:center; padding: 60px 20px;">
         <h2 style="color:#A32D2D;">Link inválido ou expirado</h2>

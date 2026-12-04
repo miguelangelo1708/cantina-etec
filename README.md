@@ -1,95 +1,77 @@
-# Cantina ETEC — Sistema Web de Divulgação e Gerenciamento do Cardápio Escolar
+# 🍽️ Cantina ETEC — Sistema Web de Divulgação e Gerenciamento do Cardápio Escolar
 
-Projeto acadêmico desenvolvido em equipe como Trabalho de Conclusão de Curso na **ETEC Parque da Juventude**. O sistema foi idealizado para centralizar a consulta ao cardápio escolar e oferecer recursos de interação entre os usuários e a administração da cantina.
+Sistema web desenvolvido como Trabalho de Conclusão de Curso (TCC), em equipe, na **ETEC Parque da Juventude**. O projeto tem como objetivo facilitar a consulta ao cardápio escolar e oferecer ferramentas de interação entre alunos, funcionários e administração da cantina.
 
-## Sobre o projeto
+A aplicação reúne uma interface desenvolvida em React e uma API em Node.js, organizada em módulos para autenticação, gerenciamento de cardápios, avaliações, comentários e administração.
 
-A proposta da Cantina ETEC é facilitar o acesso às informações sobre as refeições oferecidas pela escola, permitindo consultar cardápios, publicar avaliações e comentários e acompanhar avisos.
+## 📌 Sobre o projeto
 
-O projeto também contempla funcionalidades administrativas para o gerenciamento de alunos, funcionários, pratos, cardápios e outras informações relacionadas ao funcionamento da cantina.
+A Cantina ETEC foi idealizada para centralizar informações sobre as refeições oferecidas pela escola, permitindo que os alunos consultem os cardápios e interajam com a comunidade escolar.
 
-## Funcionalidades
+O sistema também contempla uma área administrativa para gerenciamento de usuários, pratos, cardápios, avisos e comentários.
 
-As funcionalidades abaixo correspondem aos módulos identificados no código disponibilizado neste repositório. A presença de uma funcionalidade no backend não significa, necessariamente, que ela esteja integrada a uma interface ou validada de ponta a ponta.
+## ✨ Funcionalidades
 
-### Autenticação e gerenciamento de contas
-- Cadastro de usuários.
+### 👨‍🎓 Área do aluno
+- Cadastro e autenticação de usuários.
 - Confirmação de endereço de e-mail.
-- Login e autenticação por JWT.
-- Recuperação de conta.
-- Gerenciamento de perfil e preferências de refeições.
+- Recuperação de conta e senha.
+- Consulta aos cardápios e refeições.
+- Perfil do aluno e preferências de refeição.
+- Avaliações e comentários sobre as refeições.
+- Histórico de interações.
 
-### Cardápios e refeições
-- Consulta ao cardápio do dia.
-- Consulta de cardápios por data.
-- Gerenciamento de pratos e cardápios na área administrativa.
-- Upload de imagens associado aos pratos.
+### 🍽️ Área da cantina
+- Painel de gerenciamento da cantina.
+- Gerenciamento de pratos e cardápios.
+- Organização das refeições por data.
+- Calendário de cardápios.
+- Visualização e gerenciamento de comentários.
 
-### Avaliações e comentários
-- Publicação de comentários relacionados aos cardápios.
-- Avaliações e interações dos usuários.
-- Edição e exclusão de comentários.
+### 🛠️ Administração
+- Painel administrativo.
+- Gerenciamento de alunos e funcionários.
+- Gerenciamento de pratos e cardápios.
+- Publicação e gerenciamento de avisos.
 - Moderação de comentários.
-- Consulta ao histórico de edições e moderações.
+- Histórico de ações de moderação.
 
-### Avisos e administração
-- Publicação e consulta de avisos.
-- Gerenciamento administrativo de alunos e funcionários.
-- Gerenciamento de pratos, cardápios e avisos.
+### 🔐 Segurança e serviços
+- Autenticação baseada em JWT.
+- Criptografia de senhas com bcryptjs.
+- Validação de dados com Zod.
+- Proteção e limitação de requisições.
+- Upload de imagens com Multer e Cloudinary.
+- Envio de e-mails com Nodemailer.
 
-## Tecnologias utilizadas
+*As funcionalidades descritas correspondem aos módulos presentes no código. A disponibilidade de cada fluxo depende da configuração dos serviços externos e da integração com o banco de dados.*
 
-### Backend
-- **Node.js** — ambiente de execução JavaScript.
-- **Express.js 4** — estruturação da API e gerenciamento de rotas.
-- **MySQL** — banco de dados relacional.
-- **MySQL2** — comunicação com o banco de dados.
-- **JSON Web Token (JWT)** — autenticação baseada em tokens.
-- **bcryptjs** — criptografia de senhas.
-- **Zod** — validação de dados.
-- **Multer** — tratamento de uploads.
-- **Cloudinary** — armazenamento e gerenciamento de imagens.
-- **Nodemailer** — envio de e-mails.
-- **Helmet** — aplicação de cabeçalhos HTTP relacionados à segurança.
-- **CORS** — configuração de compartilhamento de recursos entre origens.
-- **express-rate-limit** — controle de frequência de requisições.
-- **leo-profanity** — identificação e filtragem de palavras inadequadas.
+## 💻 Tecnologias utilizadas
 
 ### Frontend
-A estrutura inicial do frontend utiliza:
-- **React 18** — construção de interfaces.
-- **React DOM** — integração do React com o navegador.
+- **React 18** — construção das interfaces.
 - **TypeScript** — tipagem estática.
-- **Vite** — ferramenta de desenvolvimento e build.
-- **Tailwind CSS** — estilização.
-- **Motion** — recursos de animação.
+- **Vite** — desenvolvimento e compilação.
+- **Tailwind CSS 4** — estilização.
+- **Motion** — animações e transições.
 - **Lucide React** — biblioteca de ícones.
 
-## Arquitetura do projeto
+### Backend
+- **Node.js** — ambiente de execução.
+- **Express 4** — estruturação da API e gerenciamento de rotas.
+- **MySQL** — banco de dados relacional.
+- **MySQL2** — comunicação com o banco.
+- **JWT** — autenticação por tokens.
+- **bcryptjs** — criptografia de senhas.
+- **Zod 4** — validação de dados.
+- **Multer 2** — processamento de uploads.
+- **Cloudinary** — armazenamento de imagens.
+- **Nodemailer** — envio de e-mails.
+- **Helmet** — cabeçalhos de segurança HTTP.
+- **CORS** — configuração de acesso entre origens.
+- **express-rate-limit** — limitação de requisições.
 
-O projeto foi organizado em módulos com responsabilidades distintas:
-
-| Componente | Responsabilidade |
-|---|---|
-| Frontend | Camada de apresentação e interação com o usuário |
-| Backend | Regras de negócio, autenticação, validações e rotas da API |
-| MySQL | Persistência e organização dos dados |
-| Cloudinary | Serviço externo para armazenamento de imagens |
-| Nodemailer | Serviço de envio de e-mails |
-
-O backend foi estruturado para disponibilizar funcionalidades por meio de uma API, utilizando o MySQL para acesso aos dados e serviços externos para operações específicas.
-
-### Estado atual da implementação
-
-É importante distinguir a proposta apresentada no TCC do conteúdo efetivamente disponibilizado neste repositório.
-
-Durante a apresentação do Trabalho de Conclusão de Curso, o frontend foi utilizado como recurso visual para demonstrar a proposta e os fluxos planejados para o sistema.
-
-Entretanto, neste snapshot publicado no GitHub, a pasta `front/login` contém apenas os arquivos iniciais de configuração do projeto React/Vite. Os componentes e arquivos de implementação em `src/` não estão presentes, incluindo o arquivo `src/main.tsx` referenciado pelo `index.html`.
-
-O backend contém módulos, controladores, serviços, validações e rotas implementados. Porém, a publicação desses arquivos não comprova, por si só, a integração completa com uma interface nem a validação de todos os fluxos de ponta a ponta.
-
-## Estrutura do repositório
+## 🏗️ Estrutura do projeto
 
 ```text
 cantina-etec/
@@ -97,12 +79,12 @@ cantina-etec/
 ├── backend/
 │   ├── config/
 │   ├── controllers/
-│   ├── db.js
 │   ├── middleware/
 │   ├── routes/
 │   ├── services/
-│   ├── validations/
 │   ├── utils/
+│   ├── validations/
+│   ├── db.js
 │   ├── index.js
 │   ├── package.json
 │   ├── package-lock.json
@@ -111,6 +93,11 @@ cantina-etec/
 │
 ├── front/
 │   └── login/
+│       ├── src/
+│       │   ├── app/
+│       │   │   ├── components/
+│       │   │   └── services/
+│       │   └── styles/
 │       ├── index.html
 │       ├── package.json
 │       ├── vite.config.ts
@@ -120,32 +107,31 @@ cantina-etec/
 └── README.md
 ```
 
-## Como executar o backend
+## ⚙️ Como executar o projeto
 
 ### Pré-requisitos
 
-Antes de iniciar, você precisará de:
-
-- Node.js instalado.
-- MySQL instalado e configurado.
-- Um banco de dados compatível com a estrutura utilizada pelo projeto.
-- Credenciais dos serviços externos, caso deseje utilizar os recursos de e-mail e armazenamento de imagens.
+- Node.js e npm.
+- MySQL configurado.
+- Credenciais de acesso ao banco de dados.
+- Conta e credenciais do Cloudinary, caso utilize o armazenamento de imagens.
+- Conta de e-mail configurada para SMTP, caso utilize o envio de e-mails.
 
 ### 1. Clonar o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/miguelangelo1708/cantina-etec.git
 ```
 
-Entre na pasta do projeto:
+Entre na pasta:
 
 ```bash
 cd cantina-etec
 ```
 
-### 2. Instalar as dependências
+### 2. Configurar o backend
 
-Acesse a pasta do backend:
+Acesse a pasta:
 
 ```bash
 cd backend
@@ -154,73 +140,119 @@ cd backend
 Instale as dependências:
 
 ```bash
-npm install
+npm ci
 ```
 
-### 3. Configurar as variáveis de ambiente
+Crie seu arquivo de ambiente a partir do modelo:
 
-Na pasta `backend`, copie o arquivo de exemplo:
-
-**Windows (PowerShell):**
-
-```powershell
-Copy-Item .env.example .env
-```
-
-**Windows (CMD):**
-
+**Windows CMD:**
 ```cmd
 copy .env.example .env
 ```
 
-Edite o arquivo `.env` e configure os valores necessários para o ambiente local, incluindo as informações de conexão com o MySQL e as credenciais dos serviços externos.
+Configure as variáveis no arquivo `.env`:
 
-**Importante:** nunca compartilhe ou publique o arquivo `.env`.
+```env
+DB_HOST=seu_host
+DB_USER=seu_usuario
+DB_PASSWORD=sua_senha
+DB_TCC=nome_do_banco
 
-### 4. Preparar o banco de dados
+JWT_SECRET=sua_chave_secreta
 
-O pacote publicado não contém o schema-base completo do banco de dados.
+EMAIL_USER=seu_email
+EMAIL_PASS=sua_senha_de_aplicativo
+EMAIL_TLS_INSEGURO=false
 
-Estão disponíveis três scripts de migração:
+CLOUDINARY_CLOUD_NAME=seu_cloud_name
+CLOUDINARY_API_KEY=sua_api_key
+CLOUDINARY_API_SECRET=sua_api_secret
+
+PORT=3000
+```
+
+Utilize suas próprias credenciais. Nunca publique o arquivo `.env`.
+
+### 3. Preparar o banco de dados
+
+O repositório contém scripts de migração para funcionalidades específicas:
 
 - `migracao_email_verificado.sql`
 - `migracao_foto_perfil.sql`
 - `migracao_imagem_pratos.sql`
 
-Esses scripts complementam uma estrutura-base correspondente. Portanto, não são suficientes para criar todo o banco de dados do zero.
+**Observação:** o schema-base completo do banco de dados não está incluído neste repositório. Para executar a aplicação integralmente, é necessário disponibilizar uma estrutura MySQL compatível e aplicar as migrações correspondentes.
 
-Antes de iniciar a aplicação, é necessário disponibilizar o schema-base e aplicar as migrações necessárias.
+### 4. Iniciar o backend
 
-### 5. Iniciar o servidor
-
-Execute:
+Na pasta `backend`, execute:
 
 ```bash
 npm run dev
 ```
 
-A API utiliza a porta `3000` por padrão, podendo ser alterada pela variável de ambiente `PORT`.
+O servidor utiliza a porta `3000` por padrão, podendo ser configurada pela variável `PORT`.
 
-## Segurança
+### 5. Configurar e iniciar o frontend
 
-Algumas boas práticas importantes para executar ou evoluir o projeto:
+Abra outro terminal e acesse:
 
-- Não publicar arquivos `.env`, senhas, tokens ou chaves de serviços externos.
-- Utilizar valores fictícios no `.env.example`.
-- Manter `EMAIL_TLS_INSEGURO=false`.
-- Não desativar a validação de certificados TLS em ambientes de produção.
-- Revisar as configurações de CORS antes de uma implantação pública.
-- Atualizar URLs de confirmação e recuperação de conta que ainda apontem para `localhost`.
-- Configurar corretamente as credenciais e permissões dos serviços externos.
+```bash
+cd front/login
+```
 
-## Considerações finais
+Instale as dependências:
 
-A Cantina ETEC foi desenvolvida como um projeto acadêmico, com o objetivo de aplicar conhecimentos de desenvolvimento web, organização de APIs, banco de dados, autenticação, validação de informações e integração com serviços externos.
+```bash
+npm ci
+```
 
-O repositório disponibiliza parte significativa da implementação do backend e a estrutura inicial do frontend, mantendo documentadas as limitações do material publicado.
+Inicie o ambiente de desenvolvimento:
 
-A evolução do projeto envolve completar a implementação do frontend, estabelecer e validar sua integração com a API e disponibilizar a estrutura-base do banco de dados para permitir a reprodução completa do ambiente.
+```bash
+npm run dev
+```
+
+Para gerar a versão de produção:
+
+```bash
+npm run build
+```
+
+**Importante:** o endereço da API no frontend deve apontar para o endereço correto do backend no ambiente em que a aplicação for executada.
+
+## 🧪 Verificações realizadas
+
+Durante a preparação desta versão do repositório, foram realizadas as seguintes verificações:
+
+| Verificação | Resultado |
+|---|---|
+| Compilação de produção do frontend | Aprovada |
+| Verificação de sintaxe JavaScript do backend | Aprovada |
+| Carregamento dos schemas de validação | Aprovado |
+| Auditoria de dependências do frontend | 0 vulnerabilidades |
+| Auditoria de dependências do backend | 0 vulnerabilidades |
+
+A conexão com o MySQL depende de um servidor e de um banco de dados acessíveis. A integração completa de todos os fluxos ainda não foi validada de ponta a ponta neste ambiente.
+
+## 🔒 Segurança
+
+- Arquivos `.env` não devem ser publicados.
+- O arquivo `.env.example` contém somente valores fictícios.
+- Mantenha `EMAIL_TLS_INSEGURO=false`.
+- Não compartilhe senhas, tokens ou chaves de serviços externos.
+- Configure corretamente CORS e as URLs de produção antes de disponibilizar o sistema publicamente.
+
+## 📷 Demonstração
+
+Uma demonstração pública independente do banco de dados de produção poderá ser disponibilizada separadamente, utilizando dados fictícios para apresentar os principais fluxos da interface.
+
+O código-fonte completo do projeto está disponível neste repositório.
+
+## 🎓 Contexto acadêmico
+
+Projeto desenvolvido em equipe como Trabalho de Conclusão de Curso na **ETEC Parque da Juventude**, aplicando conhecimentos de desenvolvimento web, APIs, bancos de dados relacionais, autenticação, segurança, validação de dados e construção de interfaces.
 
 ---
 
-**Projeto acadêmico — ETEC Parque da Juventude.**
+**Cantina ETEC — Projeto acadêmico | ETEC Parque da Juventude**

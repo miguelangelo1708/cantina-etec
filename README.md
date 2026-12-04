@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://cantina-etec-demo.netlify.app/">🌐 Acessar demonstração</a> •
-  <a href="https://github.com/miguelangelo1708/cantina-etec">💻 Código-fonte</a>
+  <a href="https://cantina-etec-demo.netlify.app/"> Acessar demonstração</a> •
+  <a href="https://github.com/miguelangelo1708/cantina-etec"> Código-fonte</a>
 </p>
 
 ---

@@ -5,10 +5,34 @@
   <strong>Projeto acadêmico desenvolvido como Trabalho de Conclusão de Curso na ETEC Parque da Juventude.</strong>
 </p>
 
-<p align="center">
-  <a href="https://cantina-etec-demo.netlify.app/"> Acessar demonstração</a> •
-  <a href="https://github.com/miguelangelo1708/cantina-etec"> Código-fonte</a>
-</p>
+## Demonstração online
+
+**[Acessar Cantina ETEC — Demonstração](https://cantina-etec-demo.netlify.app/?demo=1)**
+
+A versão demonstrativa permite explorar diferentes perfis de acesso utilizando dados fictícios, sem necessidade de configurar o backend ou o banco de dados MySQL.
+
+### Como acessar
+
+Na tela de login, selecione um dos botões de acesso demonstrativo. Os campos serão preenchidos automaticamente. Todos os perfis utilizam a mesma senha:
+
+`demo123`
+
+| Perfil | E-mail | Senha |
+|---|---|---|
+| Aluno | `aluno@demo.cantina.com` | `demo123` |
+| Refeitório | `cantina@demo.cantina.com` | `demo123` |
+| Direção | `direcao@demo.cantina.com` | `demo123` |
+| Superadmin | `admin@demo.cantina.com` | `demo123` |
+
+### Funcionamento da demonstração
+
+- Utiliza uma API simulada diretamente no frontend.
+- Os dados apresentados são fictícios.
+- As operações são simuladas e não dependem do backend ou do MySQL.
+- As alterações ficam armazenadas no `localStorage` do navegador utilizado.
+- Os dados não são compartilhados entre diferentes navegadores ou dispositivos.
+
+**Observação:** as contas são exclusivamente demonstrativas. Não utilize informações pessoais, senhas reais ou dados de alunos e funcionários.
 
 ---
 
